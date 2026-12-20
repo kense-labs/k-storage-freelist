@@ -1,6 +1,6 @@
 package {
     name = "storage_freelist"
-    version = "0.1.1"
+    version = "0.1.2"
     license = "MIT"
     edition = "2026"
     description = "K0679 K 空闲空间管理 (数据与存储 / 存储引擎)"
