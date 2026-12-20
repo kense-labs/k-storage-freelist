@@ -1,4 +1,4 @@
-namespace core;
+namespace storage_freelist_core;
 
 import std;
 

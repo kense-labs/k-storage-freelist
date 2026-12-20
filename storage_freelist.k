@@ -1,7 +1,7 @@
 namespace storage_freelist;
 
 import std;
-import .internal.core;
+import .internal.storage_freelist_core;
 
 struct FreeList {
     max_pages:  i64      = 16,
@@ -51,6 +51,6 @@ fn reserve_page(fl: FreeList&) -> PageAlloc {
     let pid = fl.hwm;
     fl.hwm += 1;
     fl.used[pid] = true;
-    let _u = core::count_used(fl.used[..], fl.max_pages);
+    let _u = storage_freelist_core::count_used(fl.used[..], fl.max_pages);
     return PageAlloc { ok: true, rc: 0, page_id: pid, reused: false };
 }
