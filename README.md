@@ -1,6 +1,6 @@
 # k-storage-freelist
 
-K0679 · 空闲空间管理 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0679 · 空闲空间管理 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 空闲页列表分配器，优先复用回收链表页，否则递增高水位页号，校验页位图防重复分配与容量耗尽保护。
 
@@ -11,7 +11,7 @@ K0679 · 空闲空间管理 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import storage_freelist;`：
 
 ```sh
-k add kense-labs/k-storage-freelist --version "^0.1.0"
+k add kense-labs/k-storage-freelist --version "^0.1.1"
 k lock
 k audit
 ```
